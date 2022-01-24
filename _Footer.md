@@ -1,1 +1,2 @@
-<div align="center">Copyright &copy; 2022, Krish Garg. All Rights Reserved.</div>
+<div align="center">Copyright &copy; <span id="year">2022</span>, Krish Garg. All Rights Reserved.</div>
+<script>document.getElementById("year").innerText = new Date().getFullYear()</script>
