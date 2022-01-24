@@ -1,5 +1,3 @@
-# API Routes
-
 1. `/api/shorten`: The route to shorten a long URL. <br />
    Method: `POST` <br />
    Content Type: `application/json` <br />
