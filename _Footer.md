@@ -1,1 +1,1 @@
-<div align="center">Copyright &copy; 2021, Krish Garg. All Rights Reserved.</div>
+<div align="center">Copyright &copy; 2022, Krish Garg. All Rights Reserved.</div>
