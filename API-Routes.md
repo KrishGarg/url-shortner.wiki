@@ -27,6 +27,6 @@ POST https://tlsr.ga/api/shorten
 Content-Type: application/json
 
 {
-  "longURL": "https://www.youtube.com/watch?v=FmU6yY2_nUA"
+  "longURL": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 }
 ```
