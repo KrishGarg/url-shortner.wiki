@@ -1,3 +1,5 @@
+## Note: I made another free URL shortener but it is better with meta tags and stuff. More about it in it's [wiki](https://github.com/KrishGarg/url-shortner-2/wiki).
+
 1. `/api/shorten`: The route to shorten a long URL. <br />
    Method: `POST` <br />
    Content Type: `application/json` <br />
