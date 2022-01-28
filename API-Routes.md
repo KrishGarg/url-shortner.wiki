@@ -20,3 +20,13 @@
    Response Body Parameters:
    - `longURL` (`string`): The URL the shortened code was linked to.
    - `uses` (`number` or `integer`): The number of times the shortened code was used.
+
+Shorten Example with REST Client (VSCode Extension)
+```http
+POST https://tlsr.ga/api/shorten
+Content-Type: application/json
+
+{
+  "longURL": "https://www.youtube.com/watch?v=FmU6yY2_nUA"
+}
+```
